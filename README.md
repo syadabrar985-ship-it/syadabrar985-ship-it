@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Syed Abrar Hussain Shah
 
-<!--
-**syadabrar985-ship-it/syadabrar985-ship-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring AI Engineer | BS Computer Science, University of Baltistan, Skardu.
 
-Here are some ideas to get you started:
+I build practical AI chatbots with Python, RAG, embeddings, FAISS and LLMs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+Python • RAG • LLMs • FAISS • Streamlit • SQL • FastAPI • Prompt Engineering • Generative AI
+
+## Featured Projects
+
+| Project | Live Demo |
+| --- | --- |
+| AbrarAI — Personal AI Chatbot | https://abrarai-mgykzcmjykezpof7ysaemf.streamlit.app/ |
+| UOBS Information Chatbot | https://uobs-rag-chatbot-dveggtdaccv8exbq3hzzl6.streamlit.app/ |
+| GB Government Information Chatbot | https://gb-government-rag-chatbot.streamlit.app/ |
+
+## Connect
+
+- LinkedIn: https://www.linkedin.com/in/syed-abrar-hussain-shah-335345417/
+- GitHub: https://github.com/syadabrar985-ship-it
+- Hugging Face: https://huggingface.co/453gdgw
+
+Seeking a remote, paid AI/ML internship.
