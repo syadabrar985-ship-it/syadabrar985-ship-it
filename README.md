@@ -15,6 +15,8 @@ Python • RAG • LLMs • FAISS • Streamlit • SQL • FastAPI • Prompt E
 | AbrarAI — Personal AI Chatbot | https://abrarai-mgykzcmjykezpof7ysaemf.streamlit.app/ |
 | UOBS Information Chatbot | https://uobs-rag-chatbot-dveggtdaccv8exbq3hzzl6.streamlit.app/ |
 | GB Government Information Chatbot | https://gb-government-rag-chatbot.streamlit.app/ |
+ | [GB Tourism AI Guide](https://github.com/syadabrar985-ship-it/gb-tourism-ai-guide) | https://gb-tourism-ai-guide.streamlit.app/ |
+
 
 ## Connect
 
